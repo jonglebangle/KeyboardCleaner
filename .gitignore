@@ -1,0 +1,5 @@
+.build/
+.DS_Store
+KeyboardCleaner.app/
+.swiftpm/
+.vscode/
